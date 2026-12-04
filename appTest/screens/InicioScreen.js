@@ -22,6 +22,7 @@ export default function InicioScreen() {
                 <BarraSuperior />
                 <TituloSeccion
                     titulo={'INICIO'}
+                    mostarAtras= {false}
                 />
             </View>
             <ScrollView showsVerticalScrollIndicator={false} style={styles.scroll}>

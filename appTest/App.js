@@ -18,8 +18,8 @@ export default function App() {
     //<CategoriaScreen></CategoriaScreen>
     //<CursoDispScreen></CursoDispScreen>
     //<SolicitarCursoScreen></SolicitarCursoScreen>
-    <VerCurso></VerCurso>
-    //<FavoritosScreen></FavoritosScreen>
+    //<VerCurso></VerCurso>
+    <FavoritosScreen></FavoritosScreen>
   );
 }
 

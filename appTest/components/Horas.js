@@ -27,7 +27,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#354f52',
         borderRadius: 20,
         alignItems:'center',
-        borderWidth:1,
+        
         height: 40,
         paddingRight: 10,
         borderColor: '#2f3e46',
@@ -35,11 +35,12 @@ const styles = StyleSheet.create({
     reloj:{
         backgroundColor:'#cad2c5',
         borderRadius: 20,
-        borderWidth:2,
-        borderColor: '#cad2c5',
         margin:6,
         width: 25,
         height:25,
+        resizeMode: 'contain',
+        borderWidth:1,
+        borderColor: '#cad2c5'
     },
     horas:{
         marginLeft: 2,
